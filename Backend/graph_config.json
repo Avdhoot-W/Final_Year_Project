@@ -1,0 +1,330 @@
+{
+  "nodes": {
+    "Alandi": {
+      "id": "Alandi",
+      "lat": 18.6798,
+      "lon": 73.8996,
+      "zone": "Alandi",
+      "aqi": 112
+    },
+    "Bhosari": {
+      "id": "Bhosari",
+      "lat": 18.6264,
+      "lon": 73.8484,
+      "zone": "Bhosari",
+      "aqi": 126
+    },
+    "Pimpri": {
+      "id": "Pimpri",
+      "lat": 18.6279,
+      "lon": 73.7991,
+      "zone": "Bhosari",
+      "aqi": 133
+    },
+    "Wakad": {
+      "id": "Wakad",
+      "lat": 18.5975,
+      "lon": 73.7617,
+      "zone": "Bhosari",
+      "aqi": 127
+    },
+    "Baner": {
+      "id": "Baner",
+      "lat": 18.559,
+      "lon": 73.7879,
+      "zone": "Bhosari",
+      "aqi": 189
+    },
+    "Shivajinagar": {
+      "id": "Shivajinagar",
+      "lat": 18.5304,
+      "lon": 73.8475,
+      "zone": "Bhosari",
+      "aqi": 187
+    },
+    "Pune_Station": {
+      "id": "Pune_Station",
+      "lat": 18.5285,
+      "lon": 73.8742,
+      "zone": "Central",
+      "aqi": 64
+    },
+    "Kothrud": {
+      "id": "Kothrud",
+      "lat": 18.5074,
+      "lon": 73.8077,
+      "zone": "Bhosari",
+      "aqi": 131
+    },
+    "Yerwada": {
+      "id": "Yerwada",
+      "lat": 18.553,
+      "lon": 73.8924,
+      "zone": "Alandi",
+      "aqi": 78
+    },
+    "Viman_Nagar": {
+      "id": "Viman_Nagar",
+      "lat": 18.5679,
+      "lon": 73.9143,
+      "zone": "Hadapsar",
+      "aqi": 64
+    },
+    "Hadapsar": {
+      "id": "Hadapsar",
+      "lat": 18.5018,
+      "lon": 73.9393,
+      "zone": "Hadapsar",
+      "aqi": 89
+    },
+    "Kondhwa": {
+      "id": "Kondhwa",
+      "lat": 18.467,
+      "lon": 73.8825,
+      "zone": "Hadapsar",
+      "aqi": 43
+    },
+    "Hinjewadi": {
+      "id": "Hinjewadi",
+      "lat": 18.5913,
+      "lon": 73.7389,
+      "zone": "Bhosari",
+      "aqi": 120
+    },
+    "Kalyani_Nagar": {
+      "id": "Kalyani_Nagar",
+      "lat": 18.5463,
+      "lon": 73.9033,
+      "zone": "Hadapsar",
+      "aqi": 82
+    },
+    "Kharadi": {
+      "id": "Kharadi",
+      "lat": 18.5515,
+      "lon": 73.9348,
+      "zone": "Hadapsar",
+      "aqi": 95
+    },
+    "Swargate": {
+      "id": "Swargate",
+      "lat": 18.5018,
+      "lon": 73.8586,
+      "zone": "Central",
+      "aqi": 185
+    },
+    "Katraj": {
+      "id": "Katraj",
+      "lat": 18.4529,
+      "lon": 73.8588,
+      "zone": "Central",
+      "aqi": 150
+    }
+  },
+  "edges": [
+    {
+      "u": "Alandi",
+      "v": "Bhosari",
+      "distance_km": 8.2,
+      "travel_time_min": 20
+    },
+    {
+      "u": "Alandi",
+      "v": "Yerwada",
+      "distance_km": 11.5,
+      "travel_time_min": 25
+    },
+    {
+      "u": "Bhosari",
+      "v": "Pimpri",
+      "distance_km": 4.1,
+      "travel_time_min": 11
+    },
+    {
+      "u": "Bhosari",
+      "v": "Yerwada",
+      "distance_km": 9.8,
+      "travel_time_min": 22
+    },
+    {
+      "u": "Pimpri",
+      "v": "Wakad",
+      "distance_km": 5.3,
+      "travel_time_min": 13
+    },
+    {
+      "u": "Pimpri",
+      "v": "Shivajinagar",
+      "distance_km": 10.2,
+      "travel_time_min": 24
+    },
+    {
+      "u": "Wakad",
+      "v": "Baner",
+      "distance_km": 4.8,
+      "travel_time_min": 12
+    },
+    {
+      "u": "Baner",
+      "v": "Shivajinagar",
+      "distance_km": 5.1,
+      "travel_time_min": 13
+    },
+    {
+      "u": "Baner",
+      "v": "Kothrud",
+      "distance_km": 3.9,
+      "travel_time_min": 10
+    },
+    {
+      "u": "Shivajinagar",
+      "v": "Pune_Station",
+      "distance_km": 2.8,
+      "travel_time_min": 8
+    },
+    {
+      "u": "Shivajinagar",
+      "v": "Yerwada",
+      "distance_km": 4.9,
+      "travel_time_min": 12
+    },
+    {
+      "u": "Pune_Station",
+      "v": "Yerwada",
+      "distance_km": 3.7,
+      "travel_time_min": 10
+    },
+    {
+      "u": "Pune_Station",
+      "v": "Kothrud",
+      "distance_km": 4.2,
+      "travel_time_min": 11
+    },
+    {
+      "u": "Pune_Station",
+      "v": "Hadapsar",
+      "distance_km": 8.1,
+      "travel_time_min": 20
+    },
+    {
+      "u": "Yerwada",
+      "v": "Viman_Nagar",
+      "distance_km": 4.6,
+      "travel_time_min": 12
+    },
+    {
+      "u": "Viman_Nagar",
+      "v": "Hadapsar",
+      "distance_km": 5.9,
+      "travel_time_min": 15
+    },
+    {
+      "u": "Hadapsar",
+      "v": "Kondhwa",
+      "distance_km": 4.8,
+      "travel_time_min": 12
+    },
+    {
+      "u": "Kothrud",
+      "v": "Kondhwa",
+      "distance_km": 7.2,
+      "travel_time_min": 18
+    },
+    {
+      "u": "Alandi",
+      "v": "Pimpri",
+      "distance_km": 7.5,
+      "travel_time_min": 18
+    },
+    {
+      "u": "Yerwada",
+      "v": "Pune_Station",
+      "distance_km": 3.7,
+      "travel_time_min": 10
+    },
+    {
+      "u": "Wakad",
+      "v": "Hinjewadi",
+      "distance_km": 4.5,
+      "travel_time_min": 15
+    },
+    {
+      "u": "Baner",
+      "v": "Hinjewadi",
+      "distance_km": 8.5,
+      "travel_time_min": 22
+    },
+    {
+      "u": "Yerwada",
+      "v": "Kalyani_Nagar",
+      "distance_km": 2.1,
+      "travel_time_min": 6
+    },
+    {
+      "u": "Viman_Nagar",
+      "v": "Kalyani_Nagar",
+      "distance_km": 3.4,
+      "travel_time_min": 10
+    },
+    {
+      "u": "Kalyani_Nagar",
+      "v": "Kharadi",
+      "distance_km": 5.2,
+      "travel_time_min": 14
+    },
+    {
+      "u": "Viman_Nagar",
+      "v": "Kharadi",
+      "distance_km": 3.8,
+      "travel_time_min": 12
+    },
+    {
+      "u": "Hadapsar",
+      "v": "Kharadi",
+      "distance_km": 6.1,
+      "travel_time_min": 16
+    },
+    {
+      "u": "Shivajinagar",
+      "v": "Swargate",
+      "distance_km": 4.2,
+      "travel_time_min": 12
+    },
+    {
+      "u": "Pune_Station",
+      "v": "Swargate",
+      "distance_km": 4.8,
+      "travel_time_min": 15
+    },
+    {
+      "u": "Kothrud",
+      "v": "Swargate",
+      "distance_km": 6.3,
+      "travel_time_min": 18
+    },
+    {
+      "u": "Swargate",
+      "v": "Katraj",
+      "distance_km": 6.5,
+      "travel_time_min": 16
+    },
+    {
+      "u": "Kondhwa",
+      "v": "Katraj",
+      "distance_km": 6.8,
+      "travel_time_min": 18
+    }
+  ],
+  "zones": [
+    "Alandi",
+    "Bhosari",
+    "Hadapsar",
+    "Central"
+  ],
+  "zone_fallback_aqi": {
+    "Central": [
+      "Alandi",
+      "Bhosari",
+      "Hadapsar"
+    ]
+  }
+}

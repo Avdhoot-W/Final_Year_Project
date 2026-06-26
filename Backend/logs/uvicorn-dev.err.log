@@ -1,0 +1,135 @@
+INFO:     Will watch for changes in these directories: ['D:\\Final_Year_Project\\Backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [13468] using WatchFiles
+INFO:     Started server process [1536]
+INFO:     Waiting for application startup.
+2026-06-26 17:57:32 | INFO     | aqi_system.api | Loading models …
+2026-06-26 17:57:33 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:33 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:33 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:34 | INFO     | watchfiles.main | 2 changes detected
+D:\Final_Year_Project\.venv\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeRegressor from version 1.8.0 when using version 1.9.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+D:\Final_Year_Project\.venv\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator RandomForestRegressor from version 1.8.0 when using version 1.9.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2026-06-26 17:57:35 | INFO     | aqi_system.prediction_model | Loaded predictor: RandomForest
+2026-06-26 17:57:35 | INFO     | aqi_system.api | AQI Predictor loaded.
+2026-06-26 17:57:35 | INFO     | aqi_system.rl_agent | RL agent loaded from disk.
+2026-06-26 17:57:35 | INFO     | aqi_system.api | RL Agent loaded.
+2026-06-26 17:57:35 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:35 | INFO     | aqi_system.routing_engine | Graph loaded: 17 nodes, 31 edges (static AQI initialised)
+2026-06-26 17:57:35 | INFO     | aqi_system.api | Routing engine loaded.
+D:\Final_Year_Project\.venv\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.8.0 when using version 1.9.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+2026-06-26 17:57:35 | INFO     | aqi_system.api | Scaler loaded.
+2026-06-26 17:57:35 | INFO     | aqi_system.api | Zone stats loaded (4 zones).
+2026-06-26 17:57:35 | INFO     | aqi_system.api | Server ready.
+INFO:     Application startup complete.
+2026-06-26 17:57:35 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:35 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:37 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:37 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:37 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:38 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:41 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:41 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:51 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:51 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:51 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:52 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:53 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:53 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:54 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:55 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:55 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:56 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:57 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:57 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:58 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:58 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:57:59 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:57:59 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:00 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:00 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:00 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:01 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:01 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:02 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:02 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:02 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:03 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:03 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:04 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:04 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:04 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:05 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:05 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:06 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:06 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:07 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:08 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:09 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:09 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:10 | INFO     | watchfiles.main | 3 changes detected
+2026-06-26 17:58:10 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:11 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:12 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:12 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:23 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:23 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:23 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:24 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:25 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:25 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:26 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:26 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:27 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:28 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:29 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:29 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:32 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:32 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:32 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:33 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:34 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:34 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:35 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:36 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:36 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:36 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:38 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:38 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:39 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:39 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:40 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:40 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:41 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:41 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:41 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:42 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:43 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:43 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:43 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:44 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:44 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:45 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:45 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:46 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:46 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:46 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:47 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:47 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:48 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:48 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:48 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:49 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:49 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:50 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:50 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:51 | INFO     | watchfiles.main | 2 changes detected
+2026-06-26 17:58:52 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:52 | INFO     | watchfiles.main | 1 change detected
+2026-06-26 17:58:52 | INFO     | watchfiles.main | 2 changes detected
