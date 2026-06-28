@@ -1,10 +1,11 @@
 
 
-https://github.com/user-attachments/assets/84c078c0-23b1-4f1b-ba25-da3d220d2f30
+
 
 
 
 # Eco-Route: AI-Powered AQI Forecasting & Clean Routing
+https://github.com/user-attachments/assets/84c078c0-23b1-4f1b-ba25-da3d220d2f30
 
 An intelligent, full-stack application that leverages Machine Learning to forecast Air Quality Index (AQI) and provides users with an optimized route planner. It calculates routes balancing shortest distance and minimal pollution exposure using Dijkstra's algorithm and Open Source Routing Machine (OSRM).
 
